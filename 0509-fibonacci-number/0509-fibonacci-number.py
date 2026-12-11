@@ -19,9 +19,25 @@
 
 
 
-#  approach 3
+# #  approach 3
+# class Solution:
+#     def fib(self, n: int) -> int:
+#         if n==0 or n==1:
+#             return n
+#         return self.fib(n-1) + self.fib(n-2)
+
+
+
+# approach 4 
+
 class Solution:
     def fib(self, n: int) -> int:
+        ans = self.fun(n)
+        return ans
+        
+
+    def fun(self,n):
         if n==0 or n==1:
             return n
-        return self.fib(n-1) + self.fib(n-2)
+        return self.fun(n-1) + self.fun(n-2)
+
